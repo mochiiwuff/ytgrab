@@ -20,29 +20,58 @@
   <img src="assets/demo.gif" width="720" alt="ytgrab demo">
 </p>
 
-click through the menu, or just run it from the shell. files land in your Downloads folder.
+menu with the mouse, or commands in the shell. files go to Downloads.
 
-## install
+## windows
 
-needs [python](https://www.python.org/), [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [ffmpeg](https://ffmpeg.org/).
+1. install [git](https://git-scm.com/download/win) and [python 3.10+](https://www.python.org/downloads/) (tick **Add python.exe to PATH**)
+2. clone and install:
 
-```bash
-pip install -r requirements.txt
+```bat
+git clone https://github.com/mochiiwuff/ytgrab.git
+cd ytgrab
+install.cmd
 ```
 
-windows: copy `ytgrab.cmd` somewhere on your PATH, or run `py ytgrab.py`.
+3. **close that window**, open a new cmd, then:
 
-## usage
+```bat
+ytgrab
+```
+
+`install.cmd` installs the python packages, yt-dlp, ffmpeg, and puts `ytgrab` on your PATH.
+
+after that:
+
+```bat
+ytgrab
+ytgrab "https://youtu.be/xxxx" mp3
+ytgrab "https://www.youtube.com/watch?v=xxxx" mp4 1080p
+```
+
+## linux / mac
+
+```bash
+git clone https://github.com/mochiiwuff/ytgrab.git
+cd ytgrab
+chmod +x install.sh ytgrab.sh
+./install.sh
+```
+
+install [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [ffmpeg](https://ffmpeg.org/) yourself, then:
 
 ```bash
 ytgrab
 ```
 
-```bash
-ytgrab "https://youtu.be/xxxx" mp3
-ytgrab "https://www.youtube.com/watch?v=xxxx" mp4 1080p
+(`~/.local/bin` must be on your PATH)
+
+## usage
+
+```
+ytgrab                         menu
+ytgrab <url> mp3               audio
+ytgrab <url> mp4 1080p         video (1080p / 720p / 480p)
 ```
 
-quality is only for mp4: `1080p` / `720p` / `480p`.
-
-esc goes back. click or enter to pick.
+esc = back. click or enter = select.
