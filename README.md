@@ -49,6 +49,40 @@ ytgrab "https://youtu.be/xxxx" mp3
 ytgrab "https://www.youtube.com/watch?v=xxxx" mp4 1080p
 ```
 
+## install with pip / pipx / uv
+
+you need [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [ffmpeg](https://ffmpeg.org/) on your PATH first.
+
+**pip** (user install):
+
+```bash
+python -m pip install --user git+https://github.com/mochiiwuff/ytgrab.git
+```
+
+or from a local clone: `python -m pip install .`
+
+**pipx**:
+
+```bash
+pipx install git+https://github.com/mochiiwuff/ytgrab.git
+```
+
+**uv**:
+
+```bash
+uv tool install git+https://github.com/mochiiwuff/ytgrab.git
+```
+
+or from a local clone: `uv tool install .`
+
+all three put the `ytgrab` command on your PATH:
+
+```bash
+ytgrab
+ytgrab "https://youtu.be/xxxx" mp3
+ytgrab "https://www.youtube.com/watch?v=xxxx" mp4 1080p
+```
+
 ## linux / mac
 
 ```bash

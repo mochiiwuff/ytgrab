@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ytgrab"
+version = "0.1.0"
+description = "youtube → mp3 / mp4 downloader with a TUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["youtube", "yt-dlp", "mp3", "mp4", "tui", "downloader"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "textual",
+    "rich",
+    "pillow",
+]
+
+[project.scripts]
+ytgrab = "ytgrab:main"
+
+[tool.setuptools]
+include-package-data = true
+packages = ["ytgrab"]
+
+[tool.setuptools.package-data]
+ytgrab = ["mochiiwuff.png"]

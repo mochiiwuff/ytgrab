@@ -21,9 +21,9 @@ else {
 
 Write-Host "pip packages"
 if ($py -eq "py") {
-    & py -3 -m pip install -r "$root\requirements.txt"
+    & py -3 -m pip install "$root"
 } else {
-    & $py -m pip install -r "$root\requirements.txt"
+    & $py -m pip install "$root"
 }
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 

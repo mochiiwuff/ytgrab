@@ -10,7 +10,7 @@ from textual.binding import Binding
 from textual.containers import Center, Horizontal, Middle, Vertical
 from textual.widgets import Button, Footer, Input, Label, Log, ProgressBar, Static
 
-from ytgrab_core import (
+from ytgrab.core import (
     QUALITY,
     ToolNotFound,
     downloads_dir,
