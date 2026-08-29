@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 root=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
-python3 -m pip install -r "$root/requirements.txt"
+python3 -m pip install "$root"
 mkdir -p "$HOME/.local/bin"
 ln -sf "$root/ytgrab.sh" "$HOME/.local/bin/ytgrab"
 chmod +x "$root/ytgrab.sh" "$root/install.sh"
